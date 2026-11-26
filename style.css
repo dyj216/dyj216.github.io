@@ -99,7 +99,7 @@ h2::after {
   content: "";
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, var(--line), transparent);
+  background: var(--line);
 }
 
 /* --- Timeline entries (companies, schools) ------------------- */
@@ -353,8 +353,10 @@ kbd {
 }
 .print-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
-@media (max-width: 600px) {
-  .print-btn { position: static; display: flex; width: fit-content; margin: 0 0 1.25rem auto; }
+/* too narrow for the label next to the name: icon-only round button on the same line */
+@media (max-width: 480px) {
+  .print-btn { width: var(--print-h); padding: 0; justify-content: center; }
+  .print-label { display: none; }
 }
 
 /* ===========================================================
@@ -430,4 +432,12 @@ kbd {
   .home section.level3 { border: 0; padding: 0; margin: 0 0 6pt; transform: none; }
   .home section.level3 > p:last-child a { border: 0; padding: 0; }
   :is(h1 + p + ul, .links > ul) li > a.cta::after { content: none; }
+
+  /* page 1 = header + IONITY; older roles start on page 2 with more breathing room */
+  #jumio-corporation { break-before: page; }
+  #jumio-corporation ~ section.level3, #experience ~ section section.level3 { break-inside: avoid; }
+  #jumio-corporation, #jumio-corporation ~ section.level3,
+  #experience ~ section { line-height: 1.5; }
+  #jumio-corporation ~ section.level3, #experience ~ section section.level3 { padding-top: 6pt; }
+  #experience ~ section > h2 { margin-top: 16pt; }
 }

@@ -51,26 +51,29 @@ Experienced in agile teams working with SAFe, Scrum and Kanban.
 - Member of the SAFe System Team, responsible for the company's whole test automation solution
 - Developed and maintained the in-house Kotlin test automation framework, used by five product teams for web (Selenium), mobile (Appium on BrowserStack), REST API and database testing
 - Built the test execution service (Spring Boot, Kotlin) that runs regression suites on Kubernetes, reports results to Jira Xray and automatically files bugs
+- Redesigned test execution around RabbitMQ work queues, which made the service horizontally scalable; scaled the workers with KEDA based on queue length, and added a dedicated mobile-device queue with delayed requeue and a separate reporting queue
+- Maintained a message-sink service that persists RabbitMQ events to a database, so tests can verify asynchronous communication between microservices
 - Added test metrics with Prometheus and Grafana dashboards
 - Reviewed test code and upheld test automation best practices (linting, versioned framework releases)
-- Domain: EV charging management, Kubernetes-based microservices
 
 ### Jumio Corporation
 
 *11/2022 – 06/2023* · **Test Automation Engineer**
 
-- Member of the Quality Excellence Team: provided automation ideas and support to product teams and maintained the shared test framework
-- pytest-based test framework
+- Member of the Quality Excellence Team: provided automation ideas and support to product teams and maintained the shared pytest-based test framework
+- Refactored pytest fixture usage across the test suite: fixtures were applied inconsistently and ignored their scope and lifecycle, so setup and teardown were restructured to the correct scopes for predictable, isolated tests
 - Tested an AWS-based machine learning product for identity verification
 
 ### Commsignia, Hungary
 
 *06/2021 – 11/2022* · **Test Engineer**
 
-- Developed and maintained Java test cases for the V2X (vehicle-to-everything) communication solution
-- Developed and maintained the test framework
-- Exploratory and field testing
-- Worked in a Scrum team of 6 developers and 2 testers
+- Developed and maintained Java test cases and the test framework for the V2X (vehicle-to-everything) communication stack
+- Within the first month, drawing on SSH expertise from Balabit, identified inefficient SSH connection handling in the test framework and reworked it, significantly reducing the duration of every test run
+- Wrote Wireshark dissectors in Lua for specific V2X message types, which made network trace captures much faster to evaluate
+- Exploratory testing down to bit-level inspection of packets to uncover protocol and encoding defects
+- Field testing with real vehicles and devices on closed test tracks, verifying that the hardware and software behaved as expected in real traffic scenarios
+- Worked in a Scrum team
 
 ### Balabit (One Identity), Hungary
 
@@ -78,12 +81,11 @@ Experienced in agile teams working with SAFe, Scrum and Kanban.
 
 *Acquired by Quest Software's One Identity in 02/2018*
 
-- Developed the in-house Python test automation framework for end-to-end testing of a privileged-access proxy
-- Tests configured the product via Selenium (web UI) or REST, then connected over the supported protocols: SSH, RDP, Telnet, HTTP, VNC, MSSQL
+- Tested a network appliance that proxies administrative protocols (SSH, RDP, Telnet, HTTP, VNC, MSSQL) to audit privileged user sessions
+- Developed the in-house Python test automation framework for its end-to-end testing: tests configured the product via Selenium (web UI) or REST, then opened connections through the proxy over the supported protocols
 - Feature development, including web-based configuration, with XML, PHP, JavaScript, Angular, Python and C
-- Network appliance testing
 - Maintained test hosts (Windows, Linux, macOS) and the CI system
-- Worked in a Kanban team of 6
+- Worked in a Kanban team
 
 ### EPAM Systems, Hungary
 
@@ -101,13 +103,14 @@ Experienced in agile teams working with SAFe, Scrum and Kanban.
 - Supported test engineers in their work
 - Set up the Continuous Integration environment on Jenkins
 - Linux domain lead: organised Linux knowledge-sharing and training for the team
-- Worked in a Scrum team of 5
+- Worked in a Scrum team
 
 ### Robert Bosch, Hungary
 
 *11/2013 – 03/2015* · **Intern**
 
-- Tool development in Python
+- Developed a desktop GUI application in Python that simplified everyday version control tasks for the team
+- Learned Python on the job; it became the core language of the following test automation roles
 
 ---
 
