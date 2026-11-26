@@ -7,6 +7,25 @@
 
 ---
 
+## Summary
+
+Platform Operations Engineer with 10+ years of experience in test automation and continuous integration.
+I maintain company-wide GitLab CI/CD pipelines and AWS infrastructure with Terraform, building on a long
+background of designing and maintaining test frameworks in Python, Kotlin and Java. Focused on reliable
+pipelines, maintainable automation and helping developers ship with confidence.
+
+## Skills
+
+- **Cloud & IaC:** AWS, Terraform
+- **CI/CD:** GitLab CI/CD, Jenkins
+- **Containers:** Kubernetes, microservices
+- **Languages:** Python, Kotlin, Java, JavaScript
+- **Test automation:** pytest, Robot Framework, Selenium, REST API testing, end-to-end testing
+- **Systems:** Linux, Windows, macOS, network protocols (SSH, RDP, HTTP, VNC)
+- **Ways of working:** SAFe, Scrum, Kanban, ISTQB-certified
+
+---
+
 ## Experience
 
 ### IONITY
