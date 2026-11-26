@@ -6,7 +6,7 @@ PANDOC := pandoc -f markdown -t html5 -s --template template.html --section-divs
 
 .PHONY: all clean serve
 
-all: $(OUT)/index.html $(OUT)/cv/index.html $(OUT)/cv.css $(OUT)/contact.js
+all: $(OUT)/index.html $(OUT)/cv/index.html $(OUT)/style.css $(OUT)/contact.js
 
 $(OUT) $(OUT)/cv:
 	mkdir -p $@
