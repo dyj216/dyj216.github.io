@@ -41,7 +41,7 @@ and upvoted tracks move up the queue. I wrote the frontend in React to learn it.
 A web implementation of the word-association board game *When I Dream* (Hungarian: *Álmodj velem*).
 I built it to learn Angular.
 
-[Play it](https://dyj216.github.io/web-vivid-dreams/) [Source](https://github.com/dyj216/web-vivid-dreams)
+[Play it](/web-vivid-dreams/) [Source](https://github.com/dyj216/web-vivid-dreams)
 
 ### Wavelength
 
@@ -50,7 +50,7 @@ I built it to learn Angular.
 A web version of the party game *Wavelength*, built to learn Vue. My favourite part is the
 wavelength visualization.
 
-[Play it](https://dyj216.github.io/wavelength/) [Source](https://github.com/dyj216/wavelength)
+[Play it](/wavelength/) [Source](https://github.com/dyj216/wavelength)
 
 ## Also on GitHub
 
