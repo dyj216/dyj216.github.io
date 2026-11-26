@@ -1,28 +1,32 @@
 # Zsolt Endreffy
 
-**Platform Operations Engineer** · Test Automation · CI/CD · AWS
+**Platform Operations Engineer** · CI/CD · AWS · Kubernetes · Test Automation
 
+- **Location:** Budapest, Hungary
 - **E-mail:** <span class="js-email">shown on the web version</span>
-- **GitHub:** [github.com/dyj216](https://github.com/dyj216/)
+- **LinkedIn:** [linkedin.com/in/zsolt-endreffy](https://www.linkedin.com/in/zsolt-endreffy)
 
 ---
 
 ## Summary
 
-Platform Operations Engineer with 10+ years of experience in test automation and continuous integration.
-I maintain company-wide GitLab CI/CD pipelines and AWS infrastructure with Terraform, building on a long
-background of designing and maintaining test frameworks in Python, Kotlin and Java. Focused on reliable
-pipelines, maintainable automation and helping developers ship with confidence.
+Platform Operations Engineer with 10+ years of experience in test automation, CI/CD and cloud infrastructure.
+I maintain the company-wide GitLab CI/CD pipeline library, multi-account AWS infrastructure with Terraform and
+four Kubernetes (EKS) clusters for a European EV charging network. My background in building test frameworks
+in Kotlin, Python and Java means I care about reliable pipelines and fast feedback for developers.
+Experienced in agile teams working with SAFe, Scrum and Kanban.
 
 ## Skills
 
-- **Cloud & IaC:** AWS, Terraform
-- **CI/CD:** GitLab CI/CD, Jenkins
-- **Containers:** Kubernetes, microservices
-- **Languages:** Python, Kotlin, Java, JavaScript
-- **Test automation:** pytest, Robot Framework, Selenium, REST API testing, end-to-end testing
-- **Systems:** Linux, Windows, macOS, network protocols (SSH, RDP, HTTP, VNC)
-- **Ways of working:** SAFe, Scrum, Kanban, ISTQB-certified
+- **Cloud & IaC:** AWS (EKS, VPC, WAF, ALB/NLB, RDS, Lambda, Cognito, S3, IAM), Terraform
+- **CI/CD:** GitLab CI/CD, Jenkins, Renovate, SonarQube, Pact
+- **Containers:** Kubernetes, Helm, Docker
+- **Security:** SBOM, OSS Review Toolkit, Dependency-Track, CVE remediation
+- **Observability:** Prometheus, Grafana, Datadog
+- **Languages:** Kotlin, Python, Java, Bash, SQL
+- **Test automation:** Selenium, Appium, BrowserStack, pytest, Robot Framework, REST API testing, Jira Xray
+- **Systems:** Linux, PostgreSQL, network protocols (SSH, RDP, HTTP, VNC)
+- **Agile:** SAFe, Scrum, Kanban
 
 ---
 
@@ -30,55 +34,58 @@ pipelines, maintainable automation and helping developers ship with confidence.
 
 ### IONITY
 
-*10/2023 – today*
+*10/2023 – today* · European EV charging network · 850+ merged MRs in 60+ repositories
 
 #### Platform Operations Engineer · *06/2025 – today*
 
-- GitLab CI/CD pipeline maintenance for the whole company
-- Maintain and optimize cloud infrastructure in AWS with Terraform
-- Support developers with platform troubles
-- Continuing earlier test automation tasks
+- Maintain the shared GitLab CI/CD pipeline library used by all service repositories: build, test, code quality, Helm chart publishing, contract testing (Pact) and Terraform deployments
+- Introduced SBOM generation and open-source license scanning with OSS Review Toolkit into the shared pipelines, feeding Dependency-Track
+- Drove the network hardening of the integration environment: moved ~20 services and the authentication Lambdas behind VPN-only internal gateways, with a new VPC, Transit Gateway attachment and WAF allow-listing for third-party callbacks
+- Migrated microservices onto consolidated PostgreSQL clusters across integration, staging and production; manage databases, users and access as code
+- Operate four EKS clusters (100+ deployments per environment): Helm charts, ingress gateways, MQTT broker, cluster tooling; introduced Pluto for detecting deprecated Kubernetes APIs
+- Keep CI tooling images and GitLab runners (EC2 and Kubernetes) current and free of critical CVEs; automated GitLab token rotation
+- Manage AWS infrastructure across multiple accounts with Terraform; set up CI/CD for new services and support developers with platform issues
 
 #### Test Automation Engineer · *10/2023 – 06/2025*
 
-- Part of a SAFe System Team; main task: develop and maintain the whole test automation solution
-- Review test scripts
-- Uphold test automation best practices
-- Kotlin-based test framework
-- Electric car charging management testing
-- Kubernetes microservices
+- Member of the SAFe System Team, responsible for the company's whole test automation solution
+- Developed and maintained the in-house Kotlin test automation framework, used by five product teams for web (Selenium), mobile (Appium on BrowserStack), REST API and database testing
+- Built the test execution service (Spring Boot, Kotlin) that runs regression suites on Kubernetes, reports results to Jira Xray and automatically files bugs
+- Added test metrics with Prometheus and Grafana dashboards
+- Reviewed test code and upheld test automation best practices (linting, versioned framework releases)
+- Domain: EV charging management, Kubernetes-based microservices
 
 ### Jumio Corporation
 
 *11/2022 – 06/2023* · **Test Automation Engineer**
 
-- Part of the Quality Excellence Team; main task: provide ideas and support in automation and maintain the test framework
+- Member of the Quality Excellence Team: provided automation ideas and support to product teams and maintained the shared test framework
 - pytest-based test framework
-- AWS machine learning product
+- Tested an AWS-based machine learning product for identity verification
 
-### Commsignia Kft., Hungary
+### Commsignia, Hungary
 
 *06/2021 – 11/2022* · **Test Engineer**
 
-- Develop and maintain test cases in Java for the V2X solution
-- Develop and maintain the test framework
-- Exploratory testing
-- Field testing
-- Mixed Scrum team with 6 developers and 2 testers
+- Developed and maintained Java test cases for the V2X (vehicle-to-everything) communication solution
+- Developed and maintained the test framework
+- Exploratory and field testing
+- Worked in a Scrum team of 6 developers and 2 testers
 
-### Balabit Europe Kft., Hungary
+### Balabit (One Identity), Hungary
 
 *05/2017 – 05/2021* · **Senior QA Engineer** (from 08/2020), **QA Engineer**
 
 *Acquired by Quest Software's One Identity in 02/2018*
 
-- Development of an in-house, Python-based test automation framework used for end-to-end testing of the product, a proxy for multiple protocols. Configuration via Selenium on the web interface or via REST, then a connection is established with one of the supported protocols (SSH, RDP, Telnet, HTTP, VNC, MSSQL).
+- Developed the in-house Python test automation framework for end-to-end testing of a privileged-access proxy
+- Tests configured the product via Selenium (web UI) or REST, then connected over the supported protocols: SSH, RDP, Telnet, HTTP, VNC, MSSQL
 - Feature development, including web-based configuration, with XML, PHP, JavaScript, Angular, Python and C
 - Network appliance testing
-- Maintenance of test hosts (Windows, Linux, macOS) and the CI system
-- Kanban-style team of 6 people
+- Maintained test hosts (Windows, Linux, macOS) and the CI system
+- Worked in a Kanban team of 6
 
-### EPAM Systems Kft., Hungary
+### EPAM Systems, Hungary
 
 *02/2017 – 05/2017* · **Test Engineer**
 
@@ -86,17 +93,17 @@ pipelines, maintainable automation and helping developers ship with confidence.
 - Testing of Electronic Power Steering systems
 - Automated testing with Python
 
-### Nokia Solutions and Networks Kft., Hungary
+### Nokia Solutions and Networks, Hungary
 
 *03/2015 – 02/2017* · **Test Automation Engineer**
 
-- Python-based test automation framework development with Robot Framework
-- Support test engineers in their work
-- Continuous Integration environment setup based on Jenkins
-- Linux Domain Engineer: responsible for competence development
-- Scrum team of 5 people
+- Developed a Python test automation framework with Robot Framework
+- Supported test engineers in their work
+- Set up the Continuous Integration environment on Jenkins
+- Linux domain lead: organised Linux knowledge-sharing and training for the team
+- Worked in a Scrum team of 5
 
-### Robert Bosch Kft., Hungary
+### Robert Bosch, Hungary
 
 *11/2013 – 03/2015* · **Intern**
 
@@ -116,10 +123,6 @@ pipelines, maintainable automation and helping developers ship with confidence.
 
 *09/2008 – 01/2015* · **BSc**, Faculty of Electrical Engineering, specialization in Energetics
 
-### Mary Ward High School, Piliscsaba, Hungary
-
-*Graduated 06/2008*
-
 ---
 
 ## Certifications
@@ -129,8 +132,6 @@ pipelines, maintainable automation and helping developers ship with confidence.
 
 ## Languages
 
-| Language  | Level                                                                   |
-| --------- | ----------------------------------------------------------------------- |
-| Hungarian | Native                                                                  |
-| English   | Excellent, written and spoken (intermediate level language exam)        |
-| German    | Good written, average spoken, rarely used (intermediate level language exam) |
+- **Hungarian:** Native
+- **English:** Fluent, professional working proficiency
+- **German:** Intermediate (language exam), rarely used

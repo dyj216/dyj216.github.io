@@ -146,10 +146,10 @@ strong { color: var(--heading); font-weight: 600; }
 /* --- Summary & skills ---------------------------------------- */
 #summary p { font-size: 1.05rem; color: var(--fg); max-width: 70ch; }
 
-#skills ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
-#skills li { margin: 0; padding: 0; }
-#skills li::marker { content: none; }
-#skills strong {
+#skills ul, #languages ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+#skills li, #languages li { margin: 0; padding: 0; display: grid; grid-template-columns: 10rem 1fr; gap: 0 .5rem; }
+#skills li::marker, #languages li::marker { content: none; }
+#skills strong, #languages strong {
   display: inline-block;
   min-width: 10rem;
   color: var(--muted);
@@ -225,7 +225,7 @@ kbd {
    Print: clean, white background, black text
    =========================================================== */
 @media print {
-  @page { size: A4; margin: 14mm 16mm; }
+  @page { size: A4; margin: 11mm 14mm; }
 
   html { font-size: 10pt; }
 
@@ -237,7 +237,7 @@ kbd {
 
   body {
     font-family: "Helvetica Neue", Arial, sans-serif;
-    line-height: 1.35;
+    line-height: 1.3;
   }
 
   .no-print { display: none !important; }
@@ -273,18 +273,18 @@ kbd {
   em { font-style: italic; font-size: inherit; }
 
   ul { margin: 2pt 0 4pt; }
-  li { margin: 1pt 0; }
+  li { margin: 0; }
   li::marker { color: #000 !important; }
 
   a { text-decoration: none; }
 
-  th, td { border-bottom: 1px solid #999; padding: 2pt 8pt 2pt 0; }
+  th, td { border-bottom: 1px solid #999; padding: 1pt 8pt 1pt 0; }
   th { font-size: 9pt; }
 
   #summary p { font-size: inherit; max-width: none; margin: 0; }
-  #skills ul { gap: 0; margin: 0; }
+  #skills ul, #languages ul { gap: 0; margin: 0; }
   #skills strong { min-width: 8.5rem; }
-  h2 { margin: 10pt 0 5pt; }
+  h2 { margin: 8pt 0 4pt; }
   h3 { margin-top: 4pt; }
   section.level3 { padding-bottom: 2pt; }
   h3 + p, h4 + p { margin-bottom: 1pt; }
