@@ -4,7 +4,7 @@
 
 - **Location:** Budapest, Hungary
 - **E-mail:** <span class="js-email">shown on the web version</span>
-- **LinkedIn:** [linkedin.com/in/zsolt-endreffy](https://www.linkedin.com/in/zsolt-endreffy)
+- [LinkedIn](https://www.linkedin.com/in/zsolt-endreffy)
 
 ---
 
